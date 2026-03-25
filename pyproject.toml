@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinelsearch"
+version = "0.1.0"
+description = "Search video footage using natural language queries, fully local"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.1",
+    "chromadb>=0.4",
+    "imageio-ffmpeg>=0.5",
+    "torch>=2.0",
+    "torchvision",
+    "torchcodec>=0.11.0",
+    "transformers>=4.57.0",
+    "qwen-vl-utils>=0.0.14",
+    "accelerate",
+    "pillow",
+]
+
+[project.scripts]
+sentinelsearch = "sentinelsearch.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["sentinelsearch*"]

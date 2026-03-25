@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+models/
+.env
+.sentinelsearch/
+test_footage/
+clips_output/
+*.mp4
+.DS_Store
